@@ -20,7 +20,7 @@
 
 ### 2. 人工智能系统 AI4Sys (`ai4sys/`)
 - **课件**：`01-introduction-to-mlsys.pdf` ~ `13-llm-serving-2.pdf`（全 13 讲）
-- **小测与作业讲义**：`02-04-classroom-quiz-with-solutions.pdf`、`Assignment1_CSA(1).pdf`、`assignment1-CSA/csa_lecture.pdf`
+- **小测与作业说明**：`02-04-classroom-quiz-with-solutions.pdf`、`Assignment1_CSA(1).pdf`
 - **期末复习讲义 (`ai4sys/notes/`)**：
   - [00_总览与公式缩写速查.md](./ai4sys/notes/00_总览与公式缩写速查.md)
   - [01-04_基础_AD_硬件_CUDA速成讲义.md](./ai4sys/notes/01-04_基础_AD_硬件_CUDA速成讲义.md)
@@ -41,8 +41,3 @@
 ### 4. 信息论 (`信息论/`)
 - **课件**：`Lect.01-课程概述.pdf` ~ `Lect.11-量子信息学.pdf`（全套）
 - **期末复习**：[期末复习_极简考点与必背公式.md](./信息论/期末复习_极简考点与必背公式.md)
-
-### 5. Principle of Deep Learning / DATA8014 (`principle 课程/`)
-- **课件与复习**：`DATA8014_Lecture-Three.pdf`、[DATA8014_复习讲义.md](./principle%20课程/DATA8014_复习讲义.md)
-- **课程说明**：`HW0_assignment.md`、`ProjectGuidelines.pdf`、[ProjectGuidelines_中文翻译.md](./principle%20课程/ProjectGuidelines_中文翻译.md)
-- *(注：`book-main.pdf` 因超过 GitHub 100MB 单文件限制未收录)*

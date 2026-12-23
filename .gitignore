@@ -6,11 +6,10 @@ Thumbs.db
 # 个人论文与修改备份
 马原/
 
-# AI4Sys: 第三方大仓库、重复压缩包及作业代码包
+# AI4Sys: 第三方大仓库、重复压缩包及作业目录
 ai4sys/aisys-tutorial-for-babies/
 ai4sys/assignment1-CSA.zip
-ai4sys/assignment1-CSA/handout/
-ai4sys/assignment1-CSA/reference/
+ai4sys/assignment1-CSA/
 ai4sys/collective-comm-hw-student/
 
 # 数值方法: 重复压缩包（已解压在 数值计算-程青/）
@@ -19,14 +18,5 @@ ai4sys/collective-comm-hw-student/
 # 凸优化: 大作业代码仓库
 凸优化/大作业/sii-speedrun/
 
-# Principle 课程 (DATA8014): 超限教材(>100MB)、作业缓存/数据集/venv、嵌套仓库与个人汇报PPT
-principle 课程/book-main.pdf
-principle 课程/作业1/
-principle 课程/作业2/
-principle 课程/作业3/
-principle 课程/作业4/
-principle 课程/data8014-diffusion-simplicity-bias/
-principle 课程/data8014-diffusion-simplicity-bias-final/
-principle 课程/.waterbirds-edit/
-principle 课程/.waterbirds-script/
-principle 课程/*Waterbirds*.pptx
+# Principle 课程 (DATA8014): 期末不考，不上传
+principle 课程/
